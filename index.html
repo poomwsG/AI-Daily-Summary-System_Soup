@@ -1,11 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soup - สรุปข่าวประจำวัน</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <p>สวัสดี test one</p> 
+
+<!-- Login -->
+<section id="v-login" class="login">
+  <div class="hero">
+    <div class="sun"></div>
+    <h1>Soup</h1>
+    <p>เริ่มต้นเช้าวันใหม่ด้วยสรุปสภาพอากาศ ข่าวสำคัญที่ AI รวบรวมให้ และข้อมูลเศรษฐกิจ ในหน้าเดียว</p>
+  </div>
+  <div class="formwrap">
+    <div class="box">
+      <div class="tabs2"><button class="btn blue" id="tabIn" type="button">เข้าสู่ระบบ</button><button class="btn ghost" id="tabUp" type="button">สมัครสมาชิก</button></div>
+      <h2 id="lt">ยินดีต้อนรับกลับ</h2>
+      <div class="muted" id="ls">กรอกข้อมูลเพื่อเข้าใช้งาน</div>
+      <div id="emailRow" class="hide"><label for="email">อีเมล</label><input id="email" type="email" placeholder="name@example.com"></div>
+      <label for="user">ชื่อผู้ใช้</label><input id="user" autocomplete="username" placeholder="เช่น somchai">
+      <label for="pass">รหัสผ่าน</label><input id="pass" type="password" autocomplete="current-password" placeholder="อย่างน้อย 6 ตัวอักษร">
+      <div class="err" id="err"></div>
+      <button class="btn full" id="go" type="button">เข้าสู่ระบบ</button>
+      <p class="muted" style="margin-top:14px">เดโม: ชื่อผู้ใช้ใดก็ได้ = ผู้ใช้ทั่วไป, ใช้ <b>admin</b> = ผู้ดูแลระบบ</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- USER -->
+<section id="v-home" class="hide">
+  <header class="top"><b>☀ Morning Brief</b><span class="sp"></span><span id="hello"></span><button class="btn sm" data-logout type="button">ออกจากระบบ</button></header>
+  <main>
+    <div class="muted" id="today"></div>
+    <h2 class="sec" style="margin-top:4px">สรุปประจำวัน</h2>
+    <div class="grid">
+      <div class="card"><h3>สภาพอากาศเช้านี้</h3>
+        <div class="temp">27°C</div><div class="muted">มีเมฆบางส่วน · แพร่</div>
+        <div class="row"><span>โอกาสเกิดฝน</span><b>40%</b></div><div class="row"><span>สูงสุด / ต่ำสุด</span><b>33° / 24°</b></div></div>
+      <div class="card"><h3>ราคาทองคำ</h3>
+        <div class="row"><span>ทองคำแท่ง (รับซื้อ)</span><b>42,150</b></div>
+        <div class="row"><span>ทองคำแท่ง (ขายออก)</span><b>42,250</b></div>
+        <div class="row"><span>เปลี่ยนแปลง</span><b class="up">▲ +150</b></div></div>
+      <div class="card"><h3>อัตราแลกเปลี่ยน</h3>
+        <div class="row"><span>USD / THB</span><b>34.80 <small class="down">▼ 0.05</small></b></div>
+        <div class="row"><span>EUR / THB</span><b>37.20 <small class="up">▲ 0.10</small></b></div>
+        <div class="row"><span>JPY / THB</span><b>0.23 <small class="up">▲ 0.00</small></b></div></div>
+      <div class="card"><h3>ตลาดหุ้น</h3>
+        <div class="row"><span>SET Index</span><b>1,420.55</b></div>
+        <div class="row"><span>เปลี่ยนแปลง</span><b class="up">▲ +6.20 (0.44%)</b></div>
+        <div class="row"><span>มูลค่าซื้อขาย</span><b>4.6 หมื่นล้านบาท</b></div></div>
+    </div>
+    <h2 class="sec">ข่าวสรุปโดย AI</h2>
+    <div class="muted">เลือกหมวดหมู่ที่สนใจ (บันทึกให้อัตโนมัติ)</div>
+    <div class="chips" id="chips"></div>
+    <div class="card" id="newsbox"></div>
+  </main>
+</section>
+
+
+<!-- ADMIN -->
+<section id="v-admin" class="hide">
+  <header class="top"><b>⚙ Admin · Morning Brief</b><span class="sp"></span><span>ผู้ดูแลระบบ</span><button class="btn sm" data-logout type="button">ออกจากระบบ</button></header>
+  <main>
+    <div class="adtabs" id="adtabs"></div>
+    <div id="adbody"></div>
+  </main>
+</section>
+
+
+<script src="script.js"></script>
 </body>
 </html>
