@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><span class="sun"></span>Admin · Morning Brief</div>
+    <div class="user">
+      <span>ผู้ดูแลระบบ</span>
+      <button class="btn-logout" type="button">ออกจากระบบ</button>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main class="main" style="gap:16px">
+      <nav class="tabs">
+        <button class="tab on" type="button">ข่าวสารและหมวดหมู่</button>
+        <button class="tab" type="button">ตรวจสอบสรุป AI</button>
+        <button class="tab" type="button">อากาศ/เศรษฐกิจ</button>
+        <button class="tab" type="button">บัญชีผู้ใช้</button>
+        <button class="tab" type="button">ระบบและสำรองข้อมูล</button>
+      </nav>
+
+      <section class="panel">
+        <h3 class="card-title">เพิ่มข่าว</h3>
+        <div class="fields">
+          <div class="field"><label for="nt">หัวข้อ</label><input class="input" id="nt" placeholder="พิมพ์หัวข้อข่าว"></div>
+          <div class="field"><label for="nc">หมวดหมู่</label><input class="input" id="nc" placeholder="เทคโนโลยี"></div>
+        </div>
+        <div class="field"><label for="ns">เนื้อหาสรุป</label><input class="input" id="ns" placeholder="พิมพ์เนื้อหาสรุป"></div>
+        <button class="btn" type="button">เพิ่มข่าว</button>
+      </section>
+
+      <section class="panel table-scroll">
+        <div class="table">
+          <div class="tr head"><span>หัวข้อ</span><span>หมวด</span><span>แหล่งที่มา</span><span></span></div>
+          <div class="tr"><span>บริษัทเทคฯ เปิดตัวผู้ช่วย AI รุ่นใหม่</span><span>เทคโนโลยี</span><span>Tech Daily</span><span><button class="btn btn-sm" type="button">ลบ</button></span></div>
+          <div class="tr"><span>ผลฟุตบอลลีกคืนที่ผ่านมา</span><span>กีฬา</span><span>Sport Now</span><span><button class="btn btn-sm" type="button">ลบ</button></span></div>
+          <div class="tr"><span>ภาพยนตร์ไทยเรื่องใหม่ทำรายได้เปิดตัวสูง</span><span>บันเทิง</span><span>Ent News</span><span><button class="btn btn-sm" type="button">ลบ</button></span></div>
+          <div class="tr"><span>สภาพิจารณาร่างงบประมาณรอบใหม่</span><span>การเมือง</span><span>Daily Politics</span><span><button class="btn btn-sm" type="button">ลบ</button></span></div>
+          <div class="tr"><span>ผู้นำภูมิภาคประชุมหารือความร่วมมือเศรษฐกิจ</span><span>ต่างประเทศ</span><span>World Wire</span><span><button class="btn btn-sm" type="button">ลบ</button></span></div>
+          <div class="tr"><span>ความปลอดภัยไซเบอร์: แนวทางตั้งรหัสผ่านที่ดี</span><span>เทคโนโลยี</span><span>Tech Daily</span><span><button class="btn btn-sm" type="button">ลบ</button></span></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
